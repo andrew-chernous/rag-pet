@@ -1,0 +1,10 @@
+{
+  "name": "rag-pet",
+  "private": true,
+  "description": "Learn retrieval-augmented generation and Pi by building a docs assistant one tested feature at a time.",
+  "type": "module",
+  "packageManager": "pnpm@11.5.1",
+  "scripts": {
+    "lesson:01": "pi --no-session --no-extensions --no-mcp --tools read"
+  }
+}
