@@ -8,7 +8,7 @@ No lesson in progress yet.
 
 ## Lessons
 
-- [ ] 01 · Pi: a read-only first session
+- [x] 01 · Pi: a read-only first session — 2026-12-14
 - [ ] 02 · App: document preview
 - [ ] 03 · Harness: repeatable tests
 - [ ] 04 · Pi: project instructions
