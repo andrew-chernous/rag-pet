@@ -26,6 +26,7 @@
   },
   "include": [
     "next-env.d.ts",
+    ".pi/extensions/**/*.ts",
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts",

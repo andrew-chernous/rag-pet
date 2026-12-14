@@ -10,10 +10,10 @@ No lesson in progress yet.
 
 - [x] 01 · Pi: a read-only first session — 2026-12-14
 - [x] 02 · App: document preview — 2026-12-14
-- [ ] 03 · Harness: repeatable tests
-- [ ] 04 · Pi: project instructions
-- [ ] 05 · Harness: one ESLint rule
-- [ ] 06 · Pi: immediate lint feedback
+- [x] 03 · Harness: repeatable tests — 2026-12-14
+- [x] 04 · Pi: project instructions — 2026-12-14
+- [x] 05 · Harness: one ESLint rule — 2026-12-14
+- [x] 06 · Pi: immediate lint feedback — 2026-12-14
 - [ ] 07 · Harness: full project check
 - [ ] 08 · App: Markdown loader
 - [ ] 09 · App: Markdown cleanup

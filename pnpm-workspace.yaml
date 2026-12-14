@@ -1,0 +1,16 @@
+allowBuilds:
+  protobufjs: set this to true or false
+
+# Until typescript-eslint supports TS 7, replace its TS peers with a lint-only TS 6.
+# @* matches the semver peers, not the npm: dependency below.
+overrides:
+  'typescript-eslint>typescript@*': '-'
+  '@typescript-eslint/parser>typescript@*': '-'
+
+packageExtensions:
+  typescript-eslint: &lintTypescript
+    dependencies:
+      typescript: npm:typescript@6.0.3
+  '@typescript-eslint/parser':
+    dependencies:
+      typescript: npm:typescript@6.0.3

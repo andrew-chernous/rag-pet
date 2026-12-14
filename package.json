@@ -7,6 +7,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "lint": "eslint",
+    "check": "pnpm lint && tsc --noEmit && pnpm test",
     "test": "node --test",
     "lesson:01": "pi --no-session --no-extensions --no-mcp --tools read"
   },
@@ -16,9 +18,12 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.10.0",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "typescript": "^7.0.2"
+    "eslint": "^10.17.0",
+    "typescript": "^7.0.2",
+    "typescript-eslint": "^8.75.0"
   }
 }
