@@ -7,6 +7,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "test": "node --test",
     "lesson:01": "pi --no-session --no-extensions --no-mcp --tools read"
   },
   "dependencies": {

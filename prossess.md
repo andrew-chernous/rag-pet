@@ -9,7 +9,7 @@ No lesson in progress yet.
 ## Lessons
 
 - [x] 01 · Pi: a read-only first session — 2026-12-14
-- [ ] 02 · App: document preview
+- [x] 02 · App: document preview — 2026-12-14
 - [ ] 03 · Harness: repeatable tests
 - [ ] 04 · Pi: project instructions
 - [ ] 05 · Harness: one ESLint rule
