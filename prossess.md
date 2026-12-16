@@ -17,9 +17,9 @@ No lesson in progress yet.
 - [x] 07 · Harness: full project check — 2026-12-14
 - [x] 08 · App: Markdown loader — 2026-12-14
 - [x] 09 · App: Markdown cleanup — 2026-12-16
-- [ ] 10 · App: heading-aware chunks
-- [ ] 11 · Pi: reusable lesson prompt
-- [ ] 12 · App: embeddings
+- [x] 10 · App: heading-aware chunks — 2026-12-16
+- [x] 11 · Pi: reusable lesson prompt — 2026-12-16
+- [x] 12 · App: embeddings — 2026-12-16
 - [ ] 13 · App: persistent index
 - [ ] 14 · App: safe re-ingestion
 - [ ] 15 · Retrieval: nearest passages

@@ -7,6 +7,20 @@ const navigationPatterns = [
 ];
 
 /**
+ * Tracks top-level backtick fences across lines. Zero means the next line is outside code.
+ */
+export function nextFenceLength(line: string, openingLength: number): number {
+    // Markdown allows up to three leading spaces and requires at least three backticks.
+    const fence = /^ {0,3}(`{3,})([^`]*)$/.exec(line);
+    if (!fence) return openingLength;
+
+    const [, ticks, info] = fence;
+    if (!openingLength) return ticks.length;
+    if (ticks.length >= openingLength && !info.trim()) return 0;
+    return openingLength;
+}
+
+/**
  * Removes standalone navigation links outside backtick fences, preserving code and line endings.
  */
 export function cleanMarkdown(content: string): string {
@@ -21,16 +35,8 @@ export function cleanMarkdown(content: string): string {
             continue;
         }
 
-        // Top-level Markdown fences allow up to three spaces and at least three backticks.
-        const fence = /^ {0,3}(`{3,})([^`]*)$/.exec(part);
-        if (fence) {
-            const [, ticks, info] = fence;
-            if (!openingFenceLength) {
-                openingFenceLength = ticks.length;
-            } else if (ticks.length >= openingFenceLength && !info.trim()) {
-                openingFenceLength = 0;
-            }
-        } else if (!openingFenceLength) {
+        openingFenceLength = nextFenceLength(part, openingFenceLength);
+        if (!openingFenceLength) {
             const line = part.trim();
             if (navigationPatterns.some(pattern => pattern.test(line))) continue;
         }
