@@ -3,7 +3,7 @@
   "private": true,
   "description": "Learn retrieval-augmented generation and Pi by building a docs assistant one tested feature at a time.",
   "type": "module",
-  "packageManager": "pnpm@11.5.1",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -13,9 +13,12 @@
     "lesson:01": "pi --no-session --no-extensions --no-mcp --tools read"
   },
   "dependencies": {
+    "@openrouter/ai-sdk-provider": "^3.1.0",
+    "ai": "^7.1.5",
     "next": "^16.5.1",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@earendil-works/pi-coding-agent": "1.10.0",
