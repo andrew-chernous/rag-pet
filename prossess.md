@@ -14,9 +14,9 @@ No lesson in progress yet.
 - [x] 04 · Pi: project instructions — 2026-12-14
 - [x] 05 · Harness: one ESLint rule — 2026-12-14
 - [x] 06 · Pi: immediate lint feedback — 2026-12-14
-- [ ] 07 · Harness: full project check
-- [ ] 08 · App: Markdown loader
-- [ ] 09 · App: Markdown cleanup
+- [x] 07 · Harness: full project check — 2026-12-14
+- [x] 08 · App: Markdown loader — 2026-12-14
+- [x] 09 · App: Markdown cleanup — 2026-12-16
 - [ ] 10 · App: heading-aware chunks
 - [ ] 11 · Pi: reusable lesson prompt
 - [ ] 12 · App: embeddings

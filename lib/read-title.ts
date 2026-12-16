@@ -1,12 +1,19 @@
 import fs from 'node:fs/promises';
 
-export async function readTitle(filePath: string): Promise<string> {
-    const file = await fs.readFile(filePath, 'utf8');
-    for (const line of file.split(/\r?\n/)) {
-        if (!line.startsWith('# ')) continue;
-        const title = line.slice('# '.length).trim();
-        if (title) return title;
-    }
+/**
+ * Returns the first nonempty heading prefixed with "# ", or undefined if absent.
+ */
+export function extractTitle(content: string): string | undefined {
+    return /(?:^|\n)# ([^\n]*\S[^\n]*)/.exec(content)?.[1]?.trim();
+}
 
-    throw new Error(`No level-one heading in ${filePath}`);
+/**
+ * Reads the first nonempty level-one heading from a UTF-8 Markdown file.
+ * @throws If the file cannot be read or has no such heading.
+ */
+export async function readTitle(filePath: string): Promise<string> {
+    const content = await fs.readFile(filePath, 'utf8');
+    const title = extractTitle(content);
+    if (!title) throw new Error(`No level-one heading in ${filePath}`);
+    return title;
 }
