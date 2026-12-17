@@ -2,8 +2,9 @@ import { openrouter } from '@openrouter/ai-sdk-provider';
 import { embedMany } from 'ai';
 import { z } from 'zod';
 import type { EmbeddingProvider } from './embedding-provider.ts';
+import { EMBEDDING_MODEL_ID } from './embedding-model.ts';
 
-const model = openrouter.textEmbeddingModel('openai/text-embedding-3-small');
+const model = openrouter.textEmbeddingModel(EMBEDDING_MODEL_ID);
 const batchSchema = z.object({
     data: z.array(z.object({ index: z.number().int().nonnegative() })),
 });

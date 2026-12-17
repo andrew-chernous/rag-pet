@@ -20,7 +20,7 @@ No lesson in progress yet.
 - [x] 10 · App: heading-aware chunks — 2026-12-16
 - [x] 11 · Pi: reusable lesson prompt — 2026-12-16
 - [x] 12 · App: embeddings — 2026-12-16
-- [ ] 13 · App: persistent index
+- [x] 13 · App: persistent index — 2026-12-16
 - [ ] 14 · App: safe re-ingestion
 - [ ] 15 · Retrieval: nearest passages
 - [ ] 16 · Retrieval: no-match cutoff
