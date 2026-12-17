@@ -21,7 +21,7 @@ No lesson in progress yet.
 - [x] 11 · Pi: reusable lesson prompt — 2026-12-16
 - [x] 12 · App: embeddings — 2026-12-16
 - [x] 13 · App: persistent index — 2026-12-16
-- [ ] 14 · App: safe re-ingestion
+- [x] 14 · App: safe re-ingestion — 2026-12-17
 - [ ] 15 · Retrieval: nearest passages
 - [ ] 16 · Retrieval: no-match cutoff
 - [ ] 17 · Chat: grounded answer
