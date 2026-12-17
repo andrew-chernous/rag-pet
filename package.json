@@ -10,6 +10,7 @@
     "lint": "eslint",
     "check": "pnpm lint && tsc --noEmit && pnpm test",
     "test": "node --test",
+    "db:studio": "drizzle-kit studio",
     "lesson:01": "pi --no-session --no-extensions --no-mcp --tools read"
   },
   "dependencies": {
