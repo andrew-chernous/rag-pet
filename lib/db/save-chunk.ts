@@ -6,7 +6,7 @@ import { chunks } from './schema.ts';
  * Stores a passage and returns its UUID. The parent document determines the source, not chunk metadata.
  * @throws If the insert fails, including a missing document or incorrect vector dimension.
  */
-export async function saveChunk(db: Db, documentId: string, chunk: EmbeddedChunk): Promise<string> {
+export async function saveChunk(db: Pick<Db, 'insert'>, documentId: string, chunk: EmbeddedChunk): Promise<string> {
     const [row] = await db
         .insert(chunks)
         .values({
